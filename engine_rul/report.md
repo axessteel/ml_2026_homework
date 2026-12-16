@@ -57,7 +57,7 @@
 
 ## Воспроизведение
 
-Проверено в Python 3.12.14. Из распакованной папки проекта в macOS или Linux выполните
+Из распакованной папки проекта в macOS или Linux выполните
 
 ~~~bash
 python3.12 -m venv .venv
@@ -68,4 +68,4 @@ python main.py
 
 Три файла FD001 входят в data. Для повторной загрузки извлеките из архива NASA train_FD001.txt, test_FD001.txt и RUL_FD001.txt в эту папку. [Скрипт](main.py) заново строит модель, четыре рисунка, [таблицу прогнозов](predictions.csv) и [ошибки по диапазонам](bands.csv). В predictions.csv ошибка равна прогнозу леса минус истинный остаток.
 
-Источник данных и описания эксперимента — A. Saxena, K. Goebel, D. Simon, N. Eklund, Damage Propagation Modeling for Aircraft Engine Run-to-Failure Simulation, PHM 2008. Статья входит в архив NASA. Использованы NumPy, pandas, [RandomForestRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html), Matplotlib. Код и текст подготовлены с помощью OpenAI Codex, презентация заказана через Genspark AI Slides.
+Источник данных и описания эксперимента — A. Saxena, K. Goebel, D. Simon, N. Eklund, Damage Propagation Modeling for Aircraft Engine Run-to-Failure Simulation, PHM 2008. Статья входит в архив NASA. 
